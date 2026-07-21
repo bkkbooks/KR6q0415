@@ -19,7 +19,7 @@ metadata:
     short: J
 assets:
   parts:
-  - {seq: 0, filename: KR6q0415_000-J.yaml, hash: 'sha256:881051de0cef6f2e28e4e2cfd9745143d8e7af435e8373fef9756042203d4093'}
+  - {seq: 0, filename: KR6q0415_000-J.yaml, hash: 'sha256:3525b35125763afddc579a82e701c6d7efdea49964b2b28ad4b304319a41dd63'}
   - {seq: 1, filename: KR6q0415_001-J.yaml, hash: 'sha256:b5e219d4e09b6f944e8b4ee8dbe49edb8f165490416e1b8f2bdbca986c2203b9'}
   - {seq: 2, filename: KR6q0415_002-J.yaml, hash: 'sha256:f2a144619c16a876a225ea2a77b59e25df4518da1e1246bcc140a9ba6cb4e0ec'}
   - {seq: 3, filename: KR6q0415_003-J.yaml, hash: 'sha256:61449cf865912d18c07059a099d7445bd85888e05ab5a0575eece8deb7f64eaa'}
@@ -31,7 +31,7 @@ assets:
   - {seq: 9, filename: KR6q0415_009-J.yaml, hash: 'sha256:51d19cdeb0237714a8c4311cc9fbca64da083fb135f9c113265e15c50f51f9b8'}
   - {seq: 10, filename: KR6q0415_010-J.yaml, hash: 'sha256:964f4b7565685541f56d15e60126b4d4309111d75cac683c83af4a96c2169233'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6q0415_000-J.markers.yaml, hash: 'sha256:713bb47c4a419fe0bf596d13436504a31b685ed0b1bb743c58bda410f0eabb85'}
+  - {seq: 0, role: markers, filename: assets/KR6q0415_000-J.markers.yaml, hash: 'sha256:b4faf63efcadebe89eabe5f6c141880d887d1d480356f1ec412a7cfee14a35f8'}
   - {seq: 1, role: markers, filename: assets/KR6q0415_001-J.markers.yaml, hash: 'sha256:4322f8043f7e60bb50c2c1a0eb287cb5df8b4c10dd0fce1013cbfdf27f806f2a'}
   - {seq: 2, role: markers, filename: assets/KR6q0415_002-J.markers.yaml, hash: 'sha256:63e622becd656ae861f0cbe2fd848d03eb7df1733b5aa1f7afa85a710c70ce0e'}
   - {seq: 3, role: markers, filename: assets/KR6q0415_003-J.markers.yaml, hash: 'sha256:8001f93469469c46a997584f946a5d0cc858294070b675821fe6c1cc21d5c856'}
@@ -47,7 +47,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6q0415_J_000-mulu-1
     span:
-    - front
+    - body
     - 0
     - 0
   label: 昭覺丈雪醉禪師語錄序
@@ -57,7 +57,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6q0415_J_000-mulu-2
     span:
-    - front
+    - body
     - 336
     - 336
   label: 敘
@@ -67,7 +67,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6q0415_J_000-mulu-3
     span:
-    - front
+    - body
     - 550
     - 550
   label: 序
@@ -77,7 +77,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6q0415_J_000-mulu-4
     span:
-    - front
+    - body
     - 858
     - 858
   label: 昭覺丈雪醉禪師語錄目次
@@ -3703,4 +3703,4 @@ table_of_contents:
   label: 創甘露菴
   type: mulu
   level: 1
-hash: sha256:a892ccc06c22543a79c901ab60e9b65c5a82ac2bed6fa7268d6b76ad720226c5
+hash: sha256:5f299dea8d9b1a0e4d20be5bb552ce72d91b30a6a240f995994f178bd4ce37db
